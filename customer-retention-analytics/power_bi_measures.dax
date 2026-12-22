@@ -1,0 +1,4 @@
+Revenue = SUMX(retail, retail[quantity] * retail[unit_price])
+Orders = DISTINCTCOUNT(retail[order_id])
+Customers = DISTINCTCOUNT(retail[customer_id])
+AOV = DIVIDE([Revenue], [Orders])
