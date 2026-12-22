@@ -1,0 +1,4 @@
+Revenue = SUMX(bike_share, bike_share[riders] * bike_share[price_per_ride])
+Rides = SUM(bike_share[riders])
+Profit = SUMX(bike_share, bike_share[riders] * (bike_share[price_per_ride] - bike_share[cost_per_ride]))
+Scenario Revenue = [Revenue] * 1.05
