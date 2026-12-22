@@ -1,14 +1,18 @@
 # Customer Revenue Intelligence & Retention Analytics
-Portfolio starter project — SQL, Python, Power BI, Excel.
 
-## Objective
-Analyze retail revenue, customer purchasing behavior and RFM segments to identify retention opportunities.
+Personal portfolio demonstration for Sanjay C. AI-assisted implementation using reproducible synthetic data, not real business records.
 
-## Input
-Provide retail.csv with order_id, customer_id, order_date, quantity, unit_price. Use anonymized or public data only. Exclude cancellations and invalid quantities/prices.
+## Run
+Install dependencies with pip install -r requirements.txt, then run python generate_data.py and python analysis.py. The generator creates retail.csv. SQL examples are in analysis.sql; load cleaned data into MySQL first.
 
-## Workflow
-Run analysis.py with pandas installed. Import the cleaned CSV and RFM output into Power BI. Build monthly revenue, customer segment and average order value visuals. Validate totals against SQL.
+## Validated dataset results
+- 50,000 orders
+- 989 customers
+- Revenue: 7,776,510
+- Top 20% customer revenue share: 36.62%
+- Average order value: 155.53
 
-## Status
-Starter implementation; original dataset and PBIX not supplied. Transaction counts, revenue concentration and retention improvements are not verified results.
+![Dashboard preview](dashboard.svg)
+
+## Power BI
+Import retail.csv and monthly_revenue.csv. Add the measures from power_bi_measures.dax individually. Create KPI cards and a monthly revenue chart. The SVG is a static dashboard, not a native Power BI report. No PBIX is included. Pricing scenarios are assumptions, not forecasts.
