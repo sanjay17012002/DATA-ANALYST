@@ -1,14 +1,19 @@
 # Demand-Driven Pricing & Revenue Optimization
-Portfolio starter project — SQL, Python, Power BI.
 
-## Objective
-Evaluate bike-share revenue, seasonality and hypothetical price changes.
+Personal portfolio demonstration for Sanjay C. AI-assisted implementation using reproducible synthetic data, not real business records.
 
-## Input
-Provide bike_share.csv with date, riders, price_per_ride, cost_per_ride. Each row represents a non-overlapping observation.
+## Run
+Install dependencies with pip install -r requirements.txt, then run python generate_data.py and python analysis.py. The generator creates bike_share.csv. SQL examples are in analysis.sql; load cleaned data into MySQL first.
 
-## Workflow
-Run analysis.py with pandas installed. Import output into Power BI and visualize monthly revenue, ridership and margin. Compare price scenarios under different demand assumptions.
+## Validated dataset results
+- 239,061 rides
+- Revenue: 717,183
+- 2024 revenue: 330,987
+- 2025 revenue: 386,196
+- YoY revenue growth: 16.68%
+- 5% price increase at fixed demand: 5% revenue uplift
 
-## Status
-Starter implementation; original dataset and PBIX not supplied. Historical growth and projected uplift must be calculated and verified. Scenario results are not forecasts.
+![Dashboard preview](dashboard.svg)
+
+## Power BI
+Import bike_share.csv and monthly_revenue.csv. Add the measures from power_bi_measures.dax individually. Create KPI cards and a monthly revenue chart. The SVG is a static dashboard, not a native Power BI report. No PBIX is included. Pricing scenarios are assumptions, not forecasts.
